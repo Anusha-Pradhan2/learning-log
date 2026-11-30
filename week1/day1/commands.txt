@@ -1,0 +1,4 @@
+pwd shows where am I
+mkdir makes a new folder
+cd changes the directory
+touch creates an empty file
