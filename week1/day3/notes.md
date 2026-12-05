@@ -19,4 +19,7 @@ Functions in Python are reusable blocks of organized code that perform a specifi
 
     # calling the function
      greet()   
-    ```
+   ```
+
+## My Mistake
+- I used `type` as a variable name. `type` is a built-in function, so using it as a variable may overwrite (shadow) the built-in function. I renamed the variable to `text`.
