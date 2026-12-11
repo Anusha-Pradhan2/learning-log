@@ -7,5 +7,3 @@ I ran the code without changing the value of mass into integer. so, my code didn
 
 ## Mistake I made in Tip.py
 I first tried to run the code by changing the value of dollars and percent into float before removing the symbol. But the symbol must be removed before changing the value of dollars and percent into float.  
-
-I learnt basic python program today.
